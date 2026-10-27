@@ -15,3 +15,10 @@ __pycache__/
 
 # Emacs auto backup file
 *~
+
+# token-scrub 2026-09-14: never commit secrets
+*.pat
+github_*_pat.json
+.env*
+*secret*
+*token*
